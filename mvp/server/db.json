@@ -1,0 +1,180 @@
+{
+  "alibis": [
+    {
+      "id": "1768050599147",
+      "user": "Utilisateur anonyme",
+      "type": "professionnel",
+      "date": "2026-06-15",
+      "time": "14:00",
+      "description": "mkl,",
+      "payment": {
+        "cash": false,
+        "crypto": true,
+        "service": false
+      },
+      "responsesCount": 0,
+      "createdAt": "2026-01-10T13:09:59.147Z",
+      "typeLabel": "Absence professionnelle"
+    },
+    {
+      "id": "1768067175393",
+      "user": "Utilisateur anonyme",
+      "type": "soiree",
+      "date": "2026-06-15",
+      "time": "14:00",
+      "description": "lihiyguy",
+      "payment": {
+        "cash": true,
+        "crypto": true,
+        "service": true
+      },
+      "responsesCount": 0,
+      "createdAt": "2026-01-10T17:46:15.393Z",
+      "typeLabel": "Soirée / rendez-vous"
+    },
+    {
+      "id": "1768206140788",
+      "user": "Utilisateur anonyme",
+      "type": "professionnel",
+      "date": "2026-06-15",
+      "time": "14:00",
+      "description": "ôfxijjgkgn",
+      "payment": {
+        "cash": false,
+        "crypto": false,
+        "service": true
+      },
+      "responsesCount": 0,
+      "createdAt": "2026-01-12T08:22:20.790Z",
+      "typeLabel": "Absence professionnelle"
+    },
+    {
+      "id": "1768224717597",
+      "user": "Utilisateur anonyme",
+      "type": "professionnel",
+      "date": "2026-06-15",
+      "time": "14:00",
+      "description": "meow meow meow meow meow",
+      "payment": {
+        "cash": true,
+        "crypto": true,
+        "service": true
+      },
+      "responsesCount": 0,
+      "createdAt": "2026-01-12T13:31:57.598Z",
+      "typeLabel": "Absence professionnelle"
+    },
+    {
+      "id": "1768226894557",
+      "user": "Utilisateur anonyme",
+      "type": "soiree",
+      "date": "2026-06-15",
+      "time": "14:00",
+      "description": "jjj",
+      "payment": {
+        "cash": false,
+        "crypto": true,
+        "service": false
+      },
+      "responsesCount": 0,
+      "createdAt": "2026-01-12T14:08:14.557Z",
+      "typeLabel": "Soirée / rendez-vous"
+    },
+    {
+      "id": "1768400078976",
+      "user": "Utilisateur anonyme",
+      "type": "familial",
+      "date": "2026-06-15",
+      "time": "14:00",
+      "description": "mslf,g",
+      "payment": {
+        "cash": false,
+        "crypto": true,
+        "service": false
+      },
+      "responsesCount": 0,
+      "createdAt": "2026-01-14T14:14:38.976Z",
+      "typeLabel": "Événement familial"
+    },
+    {
+      "id": "1768401131683",
+      "user": "Utilisateur anonyme",
+      "type": "familial",
+      "date": "2026-06-15",
+      "time": "14:00",
+      "description": "msld,,g",
+      "payment": {
+        "cash": false,
+        "crypto": false,
+        "service": true
+      },
+      "responsesCount": 0,
+      "createdAt": "2026-01-14T14:32:11.683Z",
+      "typeLabel": "Événement familial"
+    },
+    {
+      "id": "1768401251934",
+      "user": "Utilisateur anonyme",
+      "type": "professionnel",
+      "date": "2026-06-15",
+      "time": "14:00",
+      "description": "mlivj,hmk,",
+      "payment": {
+        "cash": true,
+        "crypto": false,
+        "service": false
+      },
+      "responsesCount": 0,
+      "createdAt": "2026-01-14T14:34:11.934Z",
+      "typeLabel": "Absence professionnelle"
+    },
+    {
+      "id": "1768819215749",
+      "user": "Utilisateur anonyme",
+      "type": "soiree",
+      "date": "2025-07-16",
+      "time": "14:00",
+      "description": "Voir mes collègues de l'epad",
+      "payment": {
+        "cash": false,
+        "crypto": false,
+        "service": true
+      },
+      "responsesCount": 0,
+      "createdAt": "2026-01-19T10:40:15.750Z",
+      "typeLabel": "Soirée / rendez-vous"
+    },
+    {
+      "id": "1768819215749",
+      "user": "Utilisateur anonyme",
+      "type": "soiree",
+      "date": "2025-07-16",
+      "time": "14:00",
+      "description": "Voir mes collègues de l'epad",
+      "payment": {
+        "cash": false,
+        "crypto": false,
+        "service": true
+      },
+      "responsesCount": 0,
+      "createdAt": "2026-01-19T10:40:15.750Z",
+      "typeLabel": "Soirée / rendez-vous"
+    },
+    {
+      "id": "1770023872350",
+      "user": "Utilisateur anonyme",
+      "type": "professionnel",
+      "date": "2026-06-15",
+      "time": "14:00",
+      "description": "absence saint valentin",
+      "payment": {
+        "cash": true,
+        "crypto": true,
+        "service": true
+      },
+      "responsesCount": 0,
+      "createdAt": "2026-02-02T09:17:52.350Z",
+      "typeLabel": "Absence professionnelle"
+    }
+  ]
+}
